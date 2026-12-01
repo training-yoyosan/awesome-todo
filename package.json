@@ -12,6 +12,7 @@
     "build": "quasar build"
   },
   "dependencies": {
+    "@grpc/grpc-js": "1.13.6",
     "@quasar/extras": "^1.16.0",
     "firebase": "^13.1.0",
     "quasar": "^2.35.2",
@@ -22,6 +23,7 @@
   "devDependencies": {
     "@quasar/app-webpack": "^4.4.5",
     "autoprefixer": "^10.6.2",
+    "esbuild": "0.28.2",
     "eslint": "^9.39.0",
     "eslint-plugin-vue": "^10.0.0",
     "sass": "^1.93.0"
@@ -29,5 +31,13 @@
   "engines": {
     "node": ">= 20",
     "npm": ">= 9"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "1.13.6",
+    "@quasar/render-ssr-error": "2.2.6",
+    "esbuild": "0.28.2",
+    "glob": "14.0.7",
+    "minimatch": "11.0.10",
+    "uuid": "11.1.1"
   }
 }

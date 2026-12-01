@@ -14,7 +14,7 @@ Awesome TODO App
 | Firebase JS SDK | 13.1.0 (modular API: auth + realtime database) |
 | @quasar/extras | 1.18.0 |
 | Sass | 1.107.1 |
-| Node (build) | >= 20 (built with 22.22.1) |
+| Node (build) | 24.23.0 |
 
 Migrated from Quasar 1 / Vue 2 / Firebase 7 (namespaced API). Firebase
 auth and realtime-database calls now use the modular API; component
